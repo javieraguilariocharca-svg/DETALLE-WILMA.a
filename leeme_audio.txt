@@ -1,0 +1,18 @@
+MÚSICA Y ACTUALIZACIONES — DETALLE PARA WILMA
+
+Música incluida en la carpeta audio:
+- ambiente-melancolico.mp3: archivo proporcionado por el usuario, "A Dónde Va El Viento" versión acústica. Se usa en inicio, carta y jardín.
+- final-melancolico.mp3: archivo proporcionado por el usuario, "Yellow – Coldplay". Se usa solamente en la página final.
+
+La página intenta iniciar la música automáticamente al cargarse. IMPORTANTE: Chrome, Safari y otros navegadores pueden bloquear el sonido automático. Si lo bloquean, la música empezará con el primer toque o clic normal en la página; no es posible obligar al navegador a reproducir sonido sin permiso del usuario.
+
+CAMBIOS:
+- Mensaje final actualizado con el texto aprobado.
+- Decoración final ampliada con halo de luz, corazón animado y marco ornamental.
+- Estrellas y pétalos animados en las páginas.
+- El audio final comienza al entrar en final.html, no hace falta abrir el mensaje para activarlo.
+
+PARA ABRIR:
+1. Extrae el ZIP.
+2. Abre la carpeta DETALLE_WILMA en Visual Studio Code.
+3. Ejecuta index.html con Live Server.
